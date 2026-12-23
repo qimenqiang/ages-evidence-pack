@@ -1,0 +1,13 @@
+{
+  "evidence_name": "vvah-payment.json",
+  "ruleset_version": "1.0.0",
+  "extract": {
+    "results_path": "findings",
+    "path_field": "path",
+    "line_field": "line",
+    "severity_field": "confidence",
+    "severity_transform": "lower",
+    "title_field": "type"
+  },
+  "surface": { "id": "vvah-business-logic", "category": "business_logic" }
+}
