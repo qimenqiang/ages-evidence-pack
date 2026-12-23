@@ -1,0 +1,13 @@
+{
+  "evidence_name": "semgrep-raw.json",
+  "ruleset_version": "p/ci",
+  "extract": {
+    "results_path": "results",
+    "path_field": "path",
+    "line_field": "start.line",
+    "severity_field": "extra.severity",
+    "severity_transform": "lower",
+    "title_field": "check_id"
+  },
+  "surface": { "id": "semgrep-static-scan", "category": "static_analysis" }
+}
